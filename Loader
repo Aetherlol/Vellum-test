@@ -2,7 +2,7 @@ local PLACE_HRR   = 101277003916102
 local PLACE_TAEIS = 128516664027669
 local PLACE_FISH  = 107192230357786
 
-local MAIN_URL = "https://raw.githubusercontent.com/vaporized404/Vellum-test/refs/heads/main/Main"
+local MAIN_URL = "https://raw.githubusercontent.com/Aetherlol/Vellum-test/refs/heads/main/Main"
 
 local function warnBox(msg)
   warn("[Vellum Loader] " .. tostring(msg))
